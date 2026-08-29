@@ -244,3 +244,10 @@ website = "https://www.youtube.com/c/LaCocinadelC%C3%B3digo/"
 contributor = "@CSharles"
 type = "yt"
 money = "free"
+
+["Agent QA"]
+description = "Source-available QA tool for writing and running web and mobile tests in natural language, with execution memory and UI-change adaptation."
+website = "https://github.com/vostride/agent-qa"
+contributor = "@pranshuchittora"
+type = "tool"
+money = "none"
