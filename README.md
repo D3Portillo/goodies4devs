@@ -122,6 +122,10 @@ de paga :money_with_wings:
 > Lean Project Management, set your task and goals, control your due dates and
 priority of each task
 freemium :money_with_wings::free:
+### [Agent QA](https://github.com/vostride/agent-qa)
+> Source-available QA tool for writing and running web and mobile tests in natural
+language, with execution memory and UI-change adaptation.
+
 
 # Youtubers 
 ### [Píldoras informáticas](https://www.youtube.com/user/pildorasinformaticas) 
@@ -222,7 +226,9 @@ freemium :money_with_wings::free:
     </td><td><a href="https://github.com/chrisft25" title="@chrisft25"><b>@chrisft25</b></a><br/>
     2 goodies agregados</td></tr><tr><td><a href="https://github.com/CSharles" title="@CSharles"><img src="https://github.com/CSharles.png?size=40"/></a>
     </td><td><a href="https://github.com/CSharles" title="@CSharles"><b>@CSharles</b></a><br/>
-    3 goodies agregados</td></tr></tbody>
+    3 goodies agregados</td></tr><tr><td><a href="https://github.com/pranshuchittora" title="@pranshuchittora"><img src="https://github.com/pranshuchittora.png?size=40"/></a>
+    </td><td><a href="https://github.com/pranshuchittora" title="@pranshuchittora"><b>@pranshuchittora</b></a><br/>
+    1 goodies agregados</td></tr></tbody>
 </table>
 
 # 🧐 Cómo colaborar
